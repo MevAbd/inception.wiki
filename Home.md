@@ -1,10 +1,14 @@
 how to install docker : 
+
 https://docs.docker.com/engine/install/ubuntu/
 
-how to have latest version of docker-compose 
+how to have latest version of docker-compose : 
+
 https://www.codegrepper.com/code-examples/shell/how+to+upgrade+docker-compose+to+latest+version
 
 openclassroom doc : 
+
+
 https://openclassrooms.com/fr/courses/2035766-optimisez-votre-deploiement-en-creant-des-conteneurs-avec-docker/6211517-creez-votre-premier-dockerfile#:~:text=Cr%C3%A9ez%20les%20instructions%20dans%20votre,image%20de%20base%20Debian%209.
 
 nginx : 
