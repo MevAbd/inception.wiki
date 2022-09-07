@@ -14,3 +14,12 @@ https://openclassrooms.com/fr/courses/2035766-optimisez-votre-deploiement-en-cre
 nginx : 
 
 https://codingwithmanny.medium.com/configure-self-signed-ssl-for-nginx-docker-from-a-scratch-7c2bcd5478c6
+
+https://www.cyberciti.biz/faq/configure-nginx-to-use-only-tls-1-2-and-1-3/
+
+https://docs.nginx.com/nginx/admin-guide/security-controls/terminating-ssl-http/
+
+https://codingwithmanny.medium.com/configure-self-signed-ssl-for-nginx-docker-from-a-scratch-7c2bcd5478c6
+
+https://www.baeldung.com/linux/nginx-docker-container
+
