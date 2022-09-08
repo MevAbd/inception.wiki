@@ -23,3 +23,10 @@ https://codingwithmanny.medium.com/configure-self-signed-ssl-for-nginx-docker-fr
 
 https://www.baeldung.com/linux/nginx-docker-container
 
+https://www.nginx.com/resources/wiki/start/topics/recipes/wordpress/
+
+https://www.howtoforge.com/how-to-enable-tls-13-in-nginx/
+
+https://www-digitalocean-com.translate.goog/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp
+
+https://www-digitalocean-com.translate.goog/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp
