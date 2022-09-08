@@ -30,3 +30,21 @@ https://www.howtoforge.com/how-to-enable-tls-13-in-nginx/
 https://www-digitalocean-com.translate.goog/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp
 
 https://www-digitalocean-com.translate.goog/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp
+
+mariadb : 
+
+https://mariadb.com/kb/en/creating-a-custom-docker-image/
+
+https://www.interserver.net/tips/kb/import-export-databases-mysql-command-line/
+
+https://www.digitalocean.com/community/tutorials/comment-installer-mysql-sur-ubuntu-18-04-fr
+
+https://www.digitalocean.com/community/tutorials/how-to-allow-remote-access-to-mysql
+
+https://tech.osteel.me/posts/docker-for-local-web-development-part-1-a-basic-lemp-stack
+
+https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
+
+Entrypoint : 
+
+https://aws.amazon.com/fr/blogs/france/demystifier-entrypoint-et-cmd-dans-docker/
